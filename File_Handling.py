@@ -123,11 +123,11 @@ from docx import Document
 
 # =======================================================
 
-doc = Document()
+# doc = Document()
 
-doc.add_heading("Python Report", 0)
-doc.add_paragraph("Hello World !")
-doc.save("report.docx")
+# doc.add_heading("Python Report", 0)
+# doc.add_paragraph("Hello World !")
+# doc.save("report.docx")
 
 # =======================================================
 
